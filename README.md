@@ -4,7 +4,11 @@
 [![rank](https://make.fun/badge/u-tidy-panda-57-1115-midnight-pantry-rescue-recipe-a83a78e9/leopad12121/u-tidy-panda-57-1115-midnight-pantry-rescue-recipe-a83a78e9/rank.svg)](https://make.fun/bounty/u-tidy-panda-57-1115-midnight-pantry-rescue-recipe-a83a78e9/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-tidy-panda-57-1115-midnight-pantry-rescue-recipe-a83a78e9)
 [![reward](https://make.fun/badge/u-tidy-panda-57-1115-midnight-pantry-rescue-recipe-a83a78e9/leopad12121/u-tidy-panda-57-1115-midnight-pantry-rescue-recipe-a83a78e9/reward.svg)](https://make.fun/bounty/u-tidy-panda-57-1115-midnight-pantry-rescue-recipe-a83a78e9?utm_source=github&utm_medium=readme&utm_campaign=u-tidy-panda-57-1115-midnight-pantry-rescue-recipe-a83a78e9)
 
-Midnight Pantry Rescue Recipe Cards: a small deterministic Python program writes the entry to `$MAKEFUN_OUTPUT_DIR/entry.txt`. Picked from drafted candidates (see `CANDIDATES.md`) and revised once before building.
+Midnight Pantry Rescue Recipe Cards: a small deterministic
+Python program writes the selected recipe card to
+`$MAKEFUN_OUTPUT_DIR/entry.txt`. The card was picked from
+drafted candidates (see `CANDIDATES.md`) and revised once
+before building, with gram weights and timings throughout.
 
 ## Run it
 
